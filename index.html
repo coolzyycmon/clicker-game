@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker Game</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #1e1e1e;
+            color: #fff;
+        }
+        button {
+            font-size: 24px;
+            padding: 20px 40px;
+            margin: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+            background-color: #ff6f61;
+            color: #fff;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #ff3b2d;
+        }
+        h1, h2 {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Clicker Game</h1>
+    <h2>Score: <span id="score">0</span></h2>
+    <button id="clickBtn">Click Me!</button>
+
+    <script>
+        let score = 0;
+        const scoreDisplay = document.getElementById("score");
+        const clickBtn = document.getElementById("clickBtn");
+
+        clickBtn.addEventListener("click", () => {
+            score++;
+            scoreDisplay.textContent = score;
+        });
+    </script>
+</body>
+</html>
